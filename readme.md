@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@mattpocock](https://github.com/mattpocock) in [mattpocock/ts-reset](https://github.com/mattpocock/ts-reset).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 ![TS Reset - Improved TypeScript's Built-in Typings](https://raw.githubusercontent.com/mattpocock/ts-reset/main/og-image.png)
 
 **Without `ts-reset`**:
